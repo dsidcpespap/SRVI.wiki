@@ -9,4 +9,4 @@ Welcome to the SRVI wiki!
 4. [Link para a página 2 Teste](https://github.com/dsidcpespap/SRVI/wiki/Page-2 target="_blank")
 
 
-[Google](https://google.com" target="_blank)
+[Google] (http://www.google.com){target="_blank"}
